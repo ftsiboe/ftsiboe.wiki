@@ -19,23 +19,14 @@
 * [The crop insurance demand response to the Wildfire and Hurricane Indemnity Program Plus.](https://doi.org/10.1002/aepp.13314)
 
 **Crop Insurance Rating**
-* Actuarial Impacts of Rating Revisions in United States Agricultural Insurance. (working paper)
-* Regular Actuarial updates Minimizes Private to Public Risk Transfer Incentives in Agricultural Insurance. (working paper)
 * [Actuarial implications of prevented planting coverage.](https://doi.org/10.1002/aepp.13471) 
 * [Farm-level evaluation of area- and agroclimatic-based index insurance.](https://doi.org/10.1002/jaa2.77)
 * [Utilizing Topographic and Soil Features to Improve Rating for Farm‐Level Insurance Products.](https://doi.org/10.1111/ajae.12218)
-
-**Impacts of Crop Insurance**
-* Crop insurance participation and cover crop use (working paper)
-* Effects of Agricultural Insurance on Farm Technology and Technical Efficiency (working paper)
 
 **Index Insurance**
 * [Farm-level evaluation of area- and agroclimatic-based index insurance.](https://doi.org/10.1002/jaa2.77)
 
 **Agent Based Models**
-* Buy-up Price Loss Coverage can Potentially Enhance the Resiliency of U.S. Producer. (working paper)
-* Hidden Safety Net of Underutilized Supplemental Insurance in US Agriculture. (working paper)
-* Risk Reduction Impacts of Crop Insurance in the United States. (AEPP forthcoming)
 * [Utilizing Large-Scale Insurance Datasets to Calibrate Sub-County Level Crop Yields.](https://doi.org/10.1111/jori.12494)    [🗂️⚙️](https://github.com/ftsiboe/US-FarmSafetyNet-Lab/tree/main/fcip_calibrated_yields)
 * [Evaluation of alternative farm safety net program combination strategies](https://doi.org/10.1108/AFR-11-2023-0150)
 * [Utilizing Topographic and Soil Features to Improve Rating for Farm‐Level Insurance Products.](https://doi.org/10.1111/ajae.12218)
