@@ -1,1 +1,3 @@
-Follow the links below to explore other pages in this repository
+[My published work](https://github.com/ftsiboe/ftsiboe/wiki/My-published-work)
+
+[My working papers](https://github.com/ftsiboe/ftsiboe/wiki/My-working-papers)
