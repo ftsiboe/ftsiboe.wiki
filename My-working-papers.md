@@ -1,3 +1,5 @@
+**U.S. farm‑policy**
+
 * [Risk Reduction Impacts of Crop Insurance in the United States.](https://github.com/ftsiboe/ftsiboe/blob/main/working_papers/risk_reduction_impacts_of_crop_insurance_in_the_united_states.pdf) (with [Dylan Turner](https://scholar.google.com/citations?user=XFmCbrwAAAAJ&hl=en), [Katherine Baldwin](https://scholar.google.com/citations?user=ZAIOP_AAAAAJ&hl=en), [Brian Williams](https://scholar.google.com/citations?hl=en&user=K9X2MkEAAAAJ), [Erik Dohlman](https://scholar.google.com/citations?view_op=list_works&hl=en&user=mu80hNIAAAAJ), [Matthew Miller](https://www.ers.usda.gov/authors/ers-staff-directory/matthew-miller)) [***forthcoming @ AEPP***]
 * Crop insurance participation and cover crop use: Evidence from ARMS data (with [Dylan Turner](https://scholar.google.com/citations?user=XFmCbrwAAAAJ&hl=en), [Maria Bowman](https://scholar.google.com/citations?user=R_D5t8cAAAAJ), & [Roderick Rejesus](https://scholar.google.com/citations?user=uqa7Si8AAAAJ&hl=en&oi=ao)) [***forthcoming @ JAAEA***]
 * [Actuarial Impacts of Rating Revisions in United States Agricultural Insurance](https://github.com/ftsiboe/ftsiboe/blob/main/working_papers/actuarial_impacts_of_rating_revisions_in_united_states_agricultural_insurance.pdf). (sole authored) [***revision submitted***]
@@ -9,3 +11,20 @@
 * Farmer Incentives for Purchasing Agricultural Insurance. (with [Jesse Tack](https://scholar.google.com/citations?user=eCPIZ9YAAAAJ&hl=en&oi=ao)) [***analysis stage***]
 * Demand, Pricing, and Welfare in U.S. Federal Crop Insurance. (with [Ed Perry](https://scholar.google.com/citations?user=P_IbmTMAAAAJ&hl=en&oi=ao) & [Jisang Yu](https://scholar.google.com/citations?user=DGOD2AcAAAAJ&hl=en)) [***conceptualizing stage***]
 * Climate-Smart Premiums: How the Cost of Crop Insurance Adapts to Global Warming.  [***conceptualizing stage***]
+
+**Development related works on Ghana**
+* Off-Farm Income Diversification Shifts Agrarian Household Diets Towards Healthier and Nutritious Foods: Population Based Evidence from Ghana (with Ralph Armah; Ani Tsiboe-Darko; Zereyesus, Yacob; Evelyn Osei) [***forthcoming @ JAAEA***]
+* Market Integration and the Role of Transportation and Telecommunication Infrastructure: Insights for Agri-Food Value Chains Efficiency in Ghana. (with Abigail A. Adaku & Catherine Ofori-Bah) [***forthcoming @ JAAE***]
+* Charting the path to increased oi palm out in Ghana beyond area expansion: Technology or managerial capacity – Which leads the way. (with Jacob Asravor, Ayobami Adetoyinbo, & Jacob Ankamah) [***forthcoming @ Agribusiness***]
+* Gendered Preferences in Household Energy Use and Response to Price Policy in Ghana. (with John N. Ng'ombe, Agness Mzyece, Fafanyo Asiseh, Obed Quaicoe, and Edward Martey) [***initial submission***]
+* Gender Gaps in Wages and Fringe Benefits: Insights from a Ghanaian Perspective. (with Festus Attah) [***2nd revision requested***]
+* [Technology Gaps Drive Inequality in Production for Farmers with Disabilities](https://github.com/ftsiboe/GH-Agric-Productivity-Lab/blob/master/replications/tech_inefficiency_disability/DisabilityAgricProdGapGhana_public_version.pdf) | [🗂️⚙️](https://github.com/ftsiboe/GH-Agric-Productivity-Lab/tree/master/replications/tech_inefficiency_disability) [***initial submission***]
+* [Heterogeneous Impacts of Farmer Education on Technology Access and Technical Efficiency in Ghana](https://github.com/ftsiboe/GH-Agric-Productivity-Lab/tree/master/replications/tech_inefficiency_education#heterogeneous-impacts-of-farmer-education-on-technology-access-and-technical-efficiency-in-ghana) | [🗂️⚙️](https://github.com/ftsiboe/GH-Agric-Productivity-Lab/tree/master/replications/tech_inefficiency_education) [***writing stage***]
+* [Digging into the Linkages Between Resource Extraction and Farm Performance](https://github.com/ftsiboe/GH-Agric-Productivity-Lab/tree/master/replications/tech_inefficiency_resource_extract#digging-into-the-linkages-between-resource-extraction-and-farm-performance) | [🗂️⚙️](https://github.com/ftsiboe/GH-Agric-Productivity-Lab/tree/master/replications/tech_inefficiency_resource_extract) [***writing stage***]
+* Societal Peace and Cohesion Improve Farm Technology and Technical Efficiency in Ghana | [🗂️⚙️](https://github.com/ftsiboe/GH-Agric-Productivity-Lab/tree/master/replications/tech_inefficiency_conflict) [***writing stage***]
+* Financial Inclusion And Access To Credit as a Catalyst for Farm Technology Endowment and its Efficient Use  | [🗂️⚙️](https://github.com/ftsiboe/GH-Agric-Productivity-Lab/tree/master/replications/tech_inefficiency_financial_inclusion) [***conceptualizing stage***]
+
+
+
+
+
